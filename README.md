@@ -17,6 +17,7 @@ here: rebuild them there and copy the result over.
 | `customperm/` | CustomPerm |
 | `drop-the-beam/` | Drop the Beam |
 | `festive-skies/` | Festive Skies |
+| `data-pack-advanced-control/` | Data Pack Advanced Control |
 
 Copyright (C) 2026 THEFricadelle. All rights reserved. These images are published only to be shown
 on the mods' pages.
@@ -45,6 +46,7 @@ modifiez pas ici : reconstruisez-les là-bas et recopiez le résultat.
 | `customperm/` | CustomPerm |
 | `drop-the-beam/` | Drop the Beam |
 | `festive-skies/` | Festive Skies |
+| `data-pack-advanced-control/` | Data Pack Advanced Control |
 
 Copyright (C) 2026 THEFricadelle. Tous droits réservés. Ces images sont publiées uniquement pour
 être affichées sur les pages des mods.
